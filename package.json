@@ -1,0 +1,38 @@
+{
+  "name": "coral-ember-theme",
+  "displayName": "Coral Ember",
+  "description": "A warm dark theme: near-black with a red-orange undertone, coral accents, sage strings and calm blue types.",
+  "version": "1.0.0",
+  "publisher": "coral-ember",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "warm",
+    "coral"
+  ],
+  "galleryBanner": {
+    "color": "#1C1917",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Coral Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/coral-ember-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "coral-ember",
+  "version": "1.0.0",
+  "private": true,
+  "heat": 0.85,
+  "tags": ["warm", "dark", "coral"],
+  "author": null,
+  "palette": {
+    "background": "#1C1917",
+    "accent": { "primary": "#DA7756", "secondary": "#C97C3F" },
+    "escaped": "line one\nline two"
+  }
+}

@@ -1,0 +1,30 @@
+@use "sass:math";
+
+$coral: #da7756;
+$amber: #c97c3f;
+$base-size: 16px;
+
+@mixin glow($color, $strength: 0.4) {
+  box-shadow: 0 0 math.div($base-size, 2) rgba($color, $strength);
+}
+
+// Buttons
+.button {
+  padding: 0.5rem 1rem;
+  background: $coral;
+  color: #1c1917;
+
+  &:hover {
+    background: lighten($coral, 6%);
+    @include glow($coral);
+  }
+
+  &--secondary {
+    background: transparent;
+    border: 1px solid $amber;
+  }
+
+  @each $name, $value in (sm: 0.75, lg: 1.25) {
+    &--#{$name} { font-size: $base-size * $value; }
+  }
+}

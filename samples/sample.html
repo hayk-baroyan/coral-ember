@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Coral Ember &mdash; preview</title>
+    <link rel="stylesheet" href="./sample.css" />
+    <style>
+      body { margin: 0; color: #e8e4de; }
+    </style>
+  </head>
+  <body class="hearth" data-theme="dark">
+    <!-- Main navigation -->
+    <nav id="top" aria-label="Main">
+      <a href="#embers" class="link is-active">Embers</a>
+      <button type="button" disabled>Stoke</button>
+    </nav>
+    <main>
+      <h1>Warm &amp; calm</h1>
+      <p>Near-black with a <em>red-orange</em> undertone.</p>
+      <input type="text" placeholder="Search embers" required />
+    </main>
+    <script>
+      document.querySelector("#top").addEventListener("click", (e) => {
+        console.log(`clicked ${e.target.tagName}`);
+      });
+    </script>
+  </body>
+</html>

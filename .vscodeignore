@@ -1,0 +1,6 @@
+samples/**
+scripts/**
+docs/**
+*.vsix
+.gitignore
+.gitattributes

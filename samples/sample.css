@@ -1,0 +1,26 @@
+@import url("./reset.css");
+
+:root {
+  --coral: #da7756;
+  --radius: 6px;
+}
+
+/* Layout */
+body.hearth > main,
+#top .link:hover::after {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--radius) * 2);
+  color: rgb(232 228 222 / 90%);
+  background: linear-gradient(180deg, #1c1917 0%, #181513 100%);
+  font-family: "Inter", sans-serif !important;
+}
+
+input[type="text"]:focus-visible {
+  outline: 2px solid var(--coral);
+  transition: outline-offset 120ms ease-in-out;
+}
+
+@media (max-width: 640px) {
+  .link.is-active { font-weight: 600; }
+}
