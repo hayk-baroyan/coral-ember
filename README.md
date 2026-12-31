@@ -2,6 +2,8 @@
 
 **A warm dark theme for VS Code.** The background is near-black with a faint red-orange undertone instead of a cold blue-black. Coral marks everything active, and the syntax colors are calm and easy to tell apart.
 
+**[Get Coral Ember on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=haykb.coral-ember-theme)**
+
 ![TypeScript code and the terminal in Coral Ember](images/typescript.png)
 
 ## Why Coral Ember
@@ -27,6 +29,8 @@
 ![The diff editor in Coral Ember](images/diff.png)
 
 ## Install
+
+Install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=haykb.coral-ember-theme), or from inside VS Code:
 
 1. Open the Extensions view in VS Code (`Ctrl+Shift+X`, or `Cmd+Shift+X` on macOS).
 2. Search for **Coral Ember** and click **Install**.
