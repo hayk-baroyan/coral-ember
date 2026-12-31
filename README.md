@@ -1,6 +1,52 @@
 # Coral Ember
 
-A warm dark theme for VS Code. The background is near-black with a faint red-orange undertone instead of a cold blue-black. Coral marks everything active, and the syntax colors are calm and easy to tell apart.
+**A warm dark theme for VS Code.** The background is near-black with a faint red-orange undertone instead of a cold blue-black. Coral marks everything active, and the syntax colors are calm and easy to tell apart.
+
+![TypeScript code and the terminal in Coral Ember](images/typescript.png)
+
+## Why Coral Ember
+
+- **Warm, not blue.** Every surface, border and shadow comes from the same warm family.
+- **One accent for what's active.** The cursor, active tab, buttons, badges and focus borders are all coral, so you can find your place at a glance.
+- **Calm syntax colors.** Coral keywords, sage strings, soft blue types and amber numbers. Comments stay quiet in italics.
+- **Readable buttons.** Dark text on coral reaches 5.6:1 contrast, where white text would only reach about 3:1.
+- **The whole editor is covered.** Diffs, merge conflicts, terminal, debugger, notebooks and tests match too.
+
+## Screenshots
+
+### Python
+
+![Python code in Coral Ember](images/python.png)
+
+### Rust
+
+![Rust code in Coral Ember](images/rust.png)
+
+### Diff editor
+
+![The diff editor in Coral Ember](images/diff.png)
+
+## Install
+
+1. Open the Extensions view in VS Code (`Ctrl+Shift+X`, or `Cmd+Shift+X` on macOS).
+2. Search for **Coral Ember** and click **Install**.
+3. Run *Preferences: Color Theme* and pick **Coral Ember**.
+
+Or press `Ctrl+P` (`Cmd+P` on macOS) and run:
+
+```
+ext install haykb.coral-ember-theme
+```
+
+## What it covers
+
+- **Workbench:** more than 660 UI colors, covering tabs, lists, inputs, menus, notifications, settings, notebooks, chat and the Welcome page.
+- **Syntax:** JavaScript/TypeScript (including JSX/TSX), Python, Rust, HTML, CSS/SCSS, JSON/YAML/TOML, Markdown and shell scripts.
+- **Semantic highlighting:** turned on, with rules for the TypeScript server, Pylance and rust-analyzer. That includes `self`/`cls`, lifetimes, macros, type parameters and enum members.
+- **Git:** gutter, diff editor, merge editor, inline merge conflicts, explorer decorations and the source control graph.
+- **Terminal:** all 16 ANSI colors, plus the cursor, selection, find matches and command decorations.
+- **Debugger:** toolbar icons, breakpoints, stack frame highlights, debug console and variable view.
+- **Testing:** pass/fail/queued icons, error peek and coverage highlighting.
 
 ## Palette
 
@@ -25,45 +71,10 @@ Supporting colors, from the same warm family:
 | Sidebar    | `#181513` | Sidebar, panel, terminal, title and status bars              |
 | Raised     | `#24201D` | Inputs, menus, hover and suggest widgets                     |
 
-Buttons and badges use dark text on coral. White text on coral only reaches about 3:1 contrast, while dark text reaches 5.6:1.
+## Feedback
 
-## Coverage
+Found a color that looks wrong, or a language that needs work? [Open an issue](https://github.com/hayk-baroyan/coral-ember/issues). A screenshot helps.
 
-- **Workbench:** about 560 UI colors, covering tabs, lists, inputs, menus, notifications, settings, notebooks, chat and the Welcome page.
-- **Syntax:** JavaScript/TypeScript (including JSX/TSX), Python, Rust, HTML, CSS/SCSS, JSON/YAML/TOML, Markdown and shell scripts.
-- **Semantic highlighting:** turned on, with rules for the TypeScript server, Pylance and rust-analyzer. That includes `self`/`cls`, lifetimes, macros, type parameters and enum members.
-- **Git:** gutter, diff editor, merge editor, inline merge conflicts, explorer decorations and the source control graph.
-- **Terminal:** all 16 ANSI colors, plus the cursor, selection, find matches and command decorations.
-- **Debugger:** toolbar icons, breakpoints, stack frame highlights, debug console and variable view.
-- **Testing:** pass/fail/queued icons, error peek and coverage highlighting.
+## License
 
-## Install
-
-1. Download `coral-ember-theme-1.0.0.vsix` from this repository, or clone the repository.
-2. In VS Code, open the Extensions view, click the `...` menu, choose **Install from VSIX...** and pick the file. Or run this in the folder that contains it:
-
-   ```
-   code --install-extension coral-ember-theme-1.0.0.vsix
-   ```
-
-3. Run *Preferences: Color Theme* and pick **Coral Ember**.
-
-After changing the theme, rebuild the `.vsix` with `npm run package` (needs Node.js).
-
-To try it without installing, open this folder in VS Code and press `F5` (Run Extension). The theme becomes available in the new window.
-
-## Tweaking
-
-Everything lives in `themes/coral-ember-color-theme.json`. After editing, run:
-
-```powershell
-npm run validate
-```
-
-The validator checks that every color value is well formed. It also checks every workbench key against the color IDs registered by your installed VS Code, which catches typos VS Code would otherwise silently ignore. It also reports the contrast of each syntax color against the background.
-
-The `samples/` folder has a file for each supported language, plus a merge conflict and a diff, for checking changes.
-
-## Publishing
-
-`publisher` in `package.json` is a placeholder. Before publishing to the Marketplace, set it to your own publisher ID, add a `repository` field and a 128×128 `icon`.
+[MIT](LICENSE)

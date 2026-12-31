@@ -4,3 +4,6 @@ docs/**
 *.vsix
 .gitignore
 .gitattributes
+images/**
+!images/icon.png
+DEVELOPMENT.md

@@ -2,9 +2,18 @@
   "name": "coral-ember-theme",
   "displayName": "Coral Ember",
   "description": "A warm dark theme: near-black with a red-orange undertone, coral accents, sage strings and calm blue types.",
-  "version": "1.0.0",
-  "publisher": "coral-ember",
+  "version": "1.0.1",
+  "publisher": "haykb",
+  "icon": "images/icon.png",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hayk-baroyan/coral-ember.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hayk-baroyan/coral-ember/issues"
+  },
+  "homepage": "https://github.com/hayk-baroyan/coral-ember#readme",
   "engines": {
     "vscode": "^1.75.0"
   },
@@ -15,8 +24,12 @@
     "theme",
     "color-theme",
     "dark",
+    "dark theme",
     "warm",
-    "coral"
+    "coral",
+    "orange",
+    "ember",
+    "semantic highlighting"
   ],
   "galleryBanner": {
     "color": "#1C1917",
@@ -33,6 +46,6 @@
   },
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "package": "npx --yes @vscode/vsce package --allow-missing-repository"
+    "package": "npx --yes @vscode/vsce package"
   }
 }
